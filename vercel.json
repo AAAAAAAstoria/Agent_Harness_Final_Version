@@ -1,0 +1,10 @@
+{
+  "framework": null,
+  "buildCommand": "node scripts/build-site.js",
+  "outputDirectory": "public",
+  "functions": {
+    "api/chat.js": { "maxDuration": 120, "includeFiles": "knowledge/processed/**" },
+    "api/reports.js": { "maxDuration": 30 },
+    "api/nso.js": { "maxDuration": 30 }
+  }
+}
