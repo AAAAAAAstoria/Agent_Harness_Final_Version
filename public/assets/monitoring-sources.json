@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "verified_on": "2026-10-13",
+  "imagery": {
+    "provider": "NASA Global Imagery Browse Services (GIBS)",
+    "layer": "MODIS_Terra_NDSI_Snow_Cover",
+    "instrument": "MODIS / Terra",
+    "nominal_product_resolution_m": 500,
+    "cadence": "Daily",
+    "parameter": "Normalized Difference Snow Index (NDSI)",
+    "interpretation": "Presence of detected snow; not snow depth, snow-covered area percentage, or dzud risk.",
+    "missing_data": "Cloud, night, and missing observations are transparent; transparent pixels cannot be interpreted as snow-free ground.",
+    "projection": "EPSG:3857",
+    "tile_matrix_set": "GoogleMapsCompatible_Level8",
+    "format": "image/png",
+    "capabilities": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/WMTSCapabilities.xml",
+    "tile_template": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_NDSI_Snow_Cover/default/{date}/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png",
+    "colormap": "https://gibs.earthdata.nasa.gov/colormaps/v1.3/MODIS_NDSI_Snow_Cover.xml",
+    "legend": "https://gibs.earthdata.nasa.gov/legends/MODIS_NDSI_Snow_Cover_H.svg",
+    "display_period": { "start": "2023-12-01", "end": "2024-04-30", "days": 152 },
+    "api_key_required": false,
+    "true_color_background": "MODIS_Terra_CorrectedReflectance_TrueColor",
+    "terrain_background": "BlueMarble_ShadedRelief"
+  },
+  "boundaries": {
+    "provider": "geoBoundaries gbOpen / OpenStreetMap / Wambacher",
+    "boundary_id": "MNG-ADM1-14279143",
+    "source_commit": "9469f09",
+    "year_represented": "2017",
+    "build_date": "2023-12-12",
+    "administrative_level": "ADM1",
+    "units": "21 aimags and Ulaanbaatar municipality",
+    "unit_count": 22,
+    "license": "Open Data Commons Open Database License 1.0",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "source_license_url": "https://www.openstreetmap.org/copyright",
+    "metadata_url": "https://www.geoboundaries.org/api/current/gbOpen/MNG/ADM1/",
+    "download_url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/MNG/ADM1/geoBoundaries-MNG-ADM1_simplified.geojson",
+    "local_file": "assets/mongolia-adm1.geojson",
+    "geometry_modifications": "None. Display names use English transliterations; ISO identifiers match source geometry."
+  },
+  "regional_risk": {
+    "source": "knowledge/data/demo_dzud_monitoring.json",
+    "status": "Fixed demonstration data adapted from the 2023/24 event",
+    "warning": "Not official or date-specific. Never inferred from satellite imagery."
+  },
+  "recommendations": {
+    "mode": "Local SOP rules for province clicks; existing API connection and chat remain available",
+    "scope": "Demonstration decision support; official risk and activation require human verification."
+  }
+}

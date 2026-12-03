@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "title": "Mongolia Dzud Demonstration Monitoring Bulletin",
+    "version": "demo-2026.09",
+    "status": "Demonstration data",
+    "adapted_from": "Publicly available Mongolia Dzud event materials from 2023/24",
+    "last_updated": "2026-09-25 08:40 ULAT",
+    "note": "For Agent Harness course demonstration only. This is not an official live alert or real-time statistic."
+  },
+  "status": "Extreme",
+  "affected_provinces_count": 7,
+  "extreme_risk_area_percent": 24.6,
+  "livestock_loss_estimate": "2.8 million head",
+  "provinces": [
+    { "name": "Uvs", "display_name": "Uvs", "risk": "Extreme", "extreme_risk_area_percent": 34.2 },
+    { "name": "Zavkhan", "display_name": "Zavkhan", "risk": "Extreme", "extreme_risk_area_percent": 31.7 },
+    { "name": "Khovd", "display_name": "Khovd", "risk": "Extreme", "extreme_risk_area_percent": 26.3 },
+    { "name": "Arkhangai", "display_name": "Arkhangai", "risk": "High", "extreme_risk_area_percent": 22.1 },
+    { "name": "Bayankhongor", "display_name": "Bayankhongor", "risk": "High", "extreme_risk_area_percent": 20.5 },
+    { "name": "Khövsgöl", "display_name": "Khövsgöl", "risk": "High", "extreme_risk_area_percent": 18.9 },
+    { "name": "Sükhbaatar", "display_name": "Sükhbaatar", "risk": "High", "extreme_risk_area_percent": 16.8 }
+  ]
+}

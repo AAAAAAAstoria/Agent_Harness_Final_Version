@@ -1,0 +1,1391 @@
+{
+  "schema_version": "1.0",
+  "prepared_at": "2026-11-23",
+  "documents": [
+    {
+      "schema_version": "1.0",
+      "document_id": "06_undp_dzud_socioeconomic_assessment",
+      "title": "Socio-economic Impact Assessment of Dzud 2023-2024: Dzud Resilience Strategy Policy Recommendations",
+      "publisher": "United Nations Development Programme, Mongolia",
+      "publication_date": "2025",
+      "edition": "Preferred citation: UNDP (2025); internal title page says September 2024. Both are preserved; PDF creation date is not treated as publication date.",
+      "country": "Mongolia",
+      "document_type": "impact_assessment_and_policy_recommendations",
+      "event_period": "2023-2024",
+      "source_url": "https://www.undp.org/sites/g/files/zskgke326/files/2025-06/full_report_socio-economic_impact_assessment_of_dzud_2023-2024_dzud_resilience_strategy_policy_recommendations.pdf",
+      "topics": [
+        "dzud impacts",
+        "herder livelihoods",
+        "social protection",
+        "resilience",
+        "policy"
+      ],
+      "citation": "UNDP (2025). Socio-economic Impact Assessment of Dzud 2023-2024 and Dzud Resilience Strategy Policy Recommendations, Mongolia.",
+      "hazards": [
+        "dzud",
+        "drought"
+      ],
+      "source_language": "en",
+      "conversion_type": "pdf_narrative_text_extraction_visuals_omitted",
+      "extraction_method": "PyMuPDF text blocks; detected tables removed; captioned visual pages conservatively omitted",
+      "pdf_pages": 109,
+      "local_source_pdf": "sources/06_undp_dzud_socioeconomic_assessment.pdf",
+      "source_sha256": "9c5cfa777b3a23cdb6cfa5005ecb921f369f2b1657e266eb8c8b59285461cfe8",
+      "acquisition": "User-supplied local PDF",
+      "review_status": "Narrative text extraction; graphics and tables omitted. Representative retained pages checked; not a line-by-line certified transcription.",
+      "retrieval_role": "Historical evidence; preserve its reporting period",
+      "pages_without_text": [
+        2,
+        109
+      ],
+      "pages_with_less_than_15_words": [],
+      "omitted_visual_pages": [
+        {
+          "page": 6,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 7,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 8,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 9,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 17,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 18,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 19,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 20,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 21,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 22,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 25,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 26,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 27,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 29,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 30,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 33,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 36,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 37,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 38,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 39,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 40,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 41,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 42,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 43,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 44,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 45,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 46,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 47,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 48,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 51,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 52,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 53,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 55,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 56,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 57,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 59,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 60,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 61,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 63,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 64,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 65,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 67,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 68,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 69,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 97,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 98,
+          "reason": "dense numeric panel"
+        }
+      ],
+      "pages_with_table_regions_removed": [
+        12,
+        13,
+        28,
+        73,
+        74,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        85,
+        86,
+        87,
+        88,
+        89,
+        107,
+        108
+      ],
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "06_undp_dzud_socioeconomic_assessment.md",
+      "markdown_sha256": "e9ada119c2108898a6f8b41571e50e4946fbff56b1a12e43b40095aac69dd06a",
+      "word_count": 23053
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "07_fao_disaster_risk_finance_anticipatory_action",
+      "title": "Disaster risk finance and Anticipatory Action in Mongolia: Lessons from the 2022/23 dzud",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "publication_date": "2024",
+      "edition": "Technical Brief, 2024",
+      "country": "Mongolia",
+      "document_type": "technical_brief",
+      "event_period": "2022-2023",
+      "source_url": "https://www.anticipation-hub.org/Documents/Academic_Papers/Disaster_risk_finance_and_anticipatory_action_in_Mongolia.pdf",
+      "topics": [
+        "anticipatory action",
+        "disaster risk finance",
+        "hay and fodder",
+        "early warning"
+      ],
+      "citation": "FAO. 2024. Disaster risk finance and Anticipatory Action in Mongolia: Lessons from the 2022/23 dzud - Technical Brief. Ulaanbaatar. https://doi.org/10.4060/cc9192en",
+      "hazards": [
+        "dzud",
+        "drought"
+      ],
+      "source_language": "en",
+      "conversion_type": "pdf_narrative_text_extraction_visuals_omitted",
+      "extraction_method": "PyMuPDF text blocks; detected tables removed; captioned visual pages conservatively omitted",
+      "pdf_pages": 24,
+      "local_source_pdf": "sources/07_fao_disaster_risk_finance_anticipatory_action.pdf",
+      "source_sha256": "2fe49e67a5be02f664520fc480bc676c1fb3b1545976e5e4d9ada4bf391df7b7",
+      "acquisition": "Same-named public PDF recovered online because macOS blocked the supplied Safari temporary file; byte identity with the temporary file is unverified",
+      "review_status": "Narrative text extraction; graphics and tables omitted. Representative retained pages checked; not a line-by-line certified transcription.",
+      "retrieval_role": "Historical evidence; preserve its reporting period",
+      "pages_without_text": [
+        2,
+        23
+      ],
+      "pages_with_less_than_15_words": [
+        5
+      ],
+      "omitted_visual_pages": [
+        {
+          "page": 9,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 11,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 15,
+          "reason": "numbered visual/table caption"
+        }
+      ],
+      "pages_with_table_regions_removed": [
+        5,
+        6
+      ],
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "07_fao_disaster_risk_finance_anticipatory_action.md",
+      "markdown_sha256": "e194ec6a6f95287e94f0be1b83e991ab7c4755564c8a270ed558db8d62a132d5",
+      "word_count": 7892
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "08_legs_livestock_emergency_handbook_2023",
+      "title": "Livestock Emergency Guidelines and Standards",
+      "publisher": "LEGS / Practical Action Publishing",
+      "publication_date": "2023",
+      "edition": "Third edition; supplied August 2023 filename",
+      "country": "Global",
+      "document_type": "technical_standards_handbook",
+      "event_period": null,
+      "source_url": "https://www.livestock-emergency.net/wp-content/uploads/2023/08/LEGS-3rd-Edition-Handbook-August-2023.pdf",
+      "topics": [
+        "livestock",
+        "assessment",
+        "feed",
+        "water",
+        "veterinary support",
+        "destocking",
+        "shelter",
+        "inclusion"
+      ],
+      "citation": "LEGS (2023). Livestock Emergency Guidelines and Standards, 3rd edition. Rugby, UK: Practical Action Publishing. https://doi.org/10.3362/9781788532488",
+      "hazards": [
+        "multiple hazards"
+      ],
+      "source_language": "en",
+      "conversion_type": "pdf_narrative_text_extraction_visuals_omitted",
+      "extraction_method": "PyMuPDF text blocks; detected tables removed; captioned visual pages conservatively omitted",
+      "pdf_pages": 392,
+      "local_source_pdf": "sources/08_legs_livestock_emergency_handbook_2023.pdf",
+      "source_sha256": "be3c8f78e17d0398d3aef614330b760962803b09ec73552375d98cfe0fa00eee",
+      "acquisition": "Same-named public PDF recovered online because macOS blocked the supplied Safari temporary file; byte identity with the temporary file is unverified",
+      "review_status": "Narrative text extraction; graphics and tables omitted. Representative retained pages checked; not a line-by-line certified transcription.",
+      "retrieval_role": "Global technical guidance; assess local applicability",
+      "pages_without_text": [
+        2
+      ],
+      "pages_with_less_than_15_words": [
+        1,
+        3,
+        14,
+        19,
+        20,
+        47,
+        48,
+        73,
+        74,
+        78,
+        132,
+        166,
+        169,
+        170,
+        206,
+        246,
+        250,
+        290,
+        320,
+        322,
+        336,
+        357,
+        358,
+        359,
+        364,
+        376
+      ],
+      "omitted_visual_pages": [
+        {
+          "page": 5,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 6,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 7,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 8,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 9,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 10,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 28,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 29,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 31,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 32,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 33,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 34,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 36,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 43,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 49,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 51,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 56,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 75,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 79,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 83,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 84,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 85,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 86,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 87,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 91,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 93,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 96,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 98,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 99,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 108,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 114,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 115,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 116,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 118,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 119,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 121,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 122,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 124,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 125,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 131,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 139,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 141,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 142,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 144,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 145,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 146,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 151,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 152,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 177,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 178,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 180,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 181,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 182,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 183,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 186,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 187,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 216,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 217,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 219,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 220,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 221,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 222,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 227,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 247,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 248,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 249,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 260,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 262,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 263,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 264,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 268,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 269,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 297,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 299,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 300,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 301,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 302,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 304,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 306,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 321,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 331,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 332,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 333,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 334,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 335,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 341,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 342,
+          "reason": "table/visual continuation"
+        },
+        {
+          "page": 381,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 382,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 383,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 384,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 385,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 386,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 387,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 388,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 389,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 390,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 391,
+          "reason": "dense numeric panel"
+        }
+      ],
+      "pages_with_table_regions_removed": [
+        72,
+        73,
+        74,
+        109,
+        111,
+        113,
+        123,
+        126,
+        127,
+        140,
+        143,
+        147,
+        165,
+        166,
+        179,
+        184,
+        203,
+        218,
+        223,
+        243,
+        244,
+        245,
+        246,
+        261,
+        265,
+        286,
+        287,
+        288,
+        298,
+        303,
+        319,
+        320,
+        336,
+        356,
+        357,
+        358,
+        359,
+        376,
+        377
+      ],
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "08_legs_livestock_emergency_handbook_2023.md",
+      "markdown_sha256": "0b43087c5a5999155938f145b12e2e129e78bd649f1deafa9f16f2cafad0af94",
+      "word_count": 76321
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "09_core_humanitarian_standard_2024",
+      "title": "Core Humanitarian Standard on Quality and Accountability",
+      "publisher": "CHS Alliance, Groupe URD and Sphere",
+      "publication_date": "2024",
+      "edition": "Second edition, 2024",
+      "country": "Global",
+      "document_type": "humanitarian_standard",
+      "event_period": null,
+      "source_url": "https://www.corehumanitarianstandard.org/_files/ugd/e57c40_f8ca250a7bd04282b4f2e4e810daf5fc.pdf",
+      "topics": [
+        "accountability",
+        "participation",
+        "complaints",
+        "safeguarding",
+        "coordination",
+        "staff",
+        "resources"
+      ],
+      "citation": "CHS Alliance, Groupe URD and Sphere (2024). Core Humanitarian Standard on Quality and Accountability, 2024 Edition.",
+      "hazards": [
+        "multiple hazards"
+      ],
+      "source_language": "en",
+      "conversion_type": "pdf_narrative_text_extraction_visuals_omitted",
+      "extraction_method": "PyMuPDF text blocks; detected tables removed; captioned visual pages conservatively omitted; CHS requirement numbers aligned to paragraphs using PDF coordinates",
+      "pdf_pages": 20,
+      "local_source_pdf": "sources/09_core_humanitarian_standard_2024.pdf",
+      "source_sha256": "d4029777a31cdcc952ef300486126d8aa0e63bbc6177e081f8ab71ca81dd4e40",
+      "acquisition": "Same-named public PDF recovered online because macOS blocked the supplied Safari temporary file; byte identity with the temporary file is unverified",
+      "review_status": "Narrative text extraction; graphics and tables omitted. Representative retained pages checked; not a line-by-line certified transcription.",
+      "retrieval_role": "Global technical guidance; assess local applicability",
+      "pages_without_text": [],
+      "pages_with_less_than_15_words": [
+        1,
+        7
+      ],
+      "omitted_visual_pages": [
+        {
+          "page": 3,
+          "reason": "dense numeric panel"
+        }
+      ],
+      "pages_with_table_regions_removed": [
+        6
+      ],
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "09_core_humanitarian_standard_2024.md",
+      "markdown_sha256": "7089a057059a3179e27a45379aa1eca6973e9a0c1d6566290526273252145899",
+      "word_count": 2935
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "10_seads_crop_livelihoods_standards_2022",
+      "title": "Standards for Supporting Crop-related Livelihoods in Emergencies",
+      "publisher": "SEADS / Practical Action Publishing",
+      "publication_date": "2022",
+      "edition": "2022 edition",
+      "country": "Global",
+      "document_type": "technical_standards_handbook",
+      "event_period": null,
+      "source_url": "https://seads-standards.org/wp-content/uploads/2022/11/SEADS_Web_03Nov2022.pdf",
+      "topics": [
+        "crop livelihoods",
+        "assessment",
+        "seeds",
+        "inputs",
+        "infrastructure",
+        "response planning"
+      ],
+      "citation": "SEADS (2022). Standards for Supporting Crop-related Livelihoods in Emergencies. Rugby, UK: Practical Action Publishing. https://doi.org/10.3362/9781788532419",
+      "hazards": [
+        "multiple hazards"
+      ],
+      "source_language": "en",
+      "conversion_type": "pdf_narrative_text_extraction_visuals_omitted",
+      "extraction_method": "PyMuPDF text blocks; detected tables removed; captioned visual pages conservatively omitted",
+      "pdf_pages": 164,
+      "local_source_pdf": "sources/10_seads_crop_livelihoods_standards_2022.pdf",
+      "source_sha256": "e8238fadb8e3de41fde0a0dbfb86d0726ac6020a40ad7270c35bf65b12442de2",
+      "acquisition": "Same-named public PDF recovered online because macOS blocked the supplied Safari temporary file; byte identity with the temporary file is unverified",
+      "review_status": "Narrative text extraction; graphics and tables omitted. Representative retained pages checked; not a line-by-line certified transcription.",
+      "retrieval_role": "Global technical guidance; assess local applicability",
+      "pages_without_text": [
+        1,
+        40,
+        61,
+        84,
+        103,
+        121
+      ],
+      "pages_with_less_than_15_words": [
+        2,
+        8,
+        12,
+        27,
+        39,
+        60,
+        83,
+        102,
+        120,
+        142,
+        143,
+        144,
+        146
+      ],
+      "omitted_visual_pages": [
+        {
+          "page": 5,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 6,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 7,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 10,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 15,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 17,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 21,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 22,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 24,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 26,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 37,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 41,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 42,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 64,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 65,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 66,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 67,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 68,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 69,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 70,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 79,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 86,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 88,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 89,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 91,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 92,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 93,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 100,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 105,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 106,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 108,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 109,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 110,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 112,
+          "reason": "numbered visual/table caption"
+        },
+        {
+          "page": 137,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 138,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 139,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 150,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 151,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 152,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 153,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 155,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 159,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 160,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 161,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 162,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 163,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 164,
+          "reason": "dense numeric panel"
+        }
+      ],
+      "pages_with_table_regions_removed": [
+        59,
+        82,
+        131,
+        132,
+        133,
+        134,
+        140,
+        141,
+        143,
+        144,
+        146,
+        147,
+        148,
+        149,
+        157
+      ],
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "10_seads_crop_livelihoods_standards_2022.md",
+      "markdown_sha256": "980322e3fcf7d12b855bf8e751d50ea51e0b8f9e54380043aeed0d3b79407a6d",
+      "word_count": 41928
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "13_un_mongolia_dzud_response_plan_march_2024",
+      "title": "Mongolia: 2024 Dzud Response Plan - March 2024 update",
+      "publisher": "United Nations Mongolia / Humanitarian Country Team",
+      "publication_date": "2024-03-25",
+      "edition": "Issued 25 March 2024; landing page published 1 April 2024",
+      "country": "Mongolia",
+      "document_type": "historical_response_plan",
+      "event_period": "December 2023-June 2024",
+      "source_url": "https://mongolia.un.org/en/264825-mongolia-dzud-response-plan-march-2024-update",
+      "topics": [
+        "humanitarian response",
+        "cash",
+        "livelihoods",
+        "nutrition",
+        "health",
+        "education",
+        "WASH",
+        "protection"
+      ],
+      "citation": "United Nations Mongolia / HCT (2024). 2024 Dzud Response Plan, issued 25 March 2024.",
+      "hazards": [
+        "dzud",
+        "drought"
+      ],
+      "source_language": "en",
+      "conversion_type": "pdf_narrative_text_extraction_visuals_omitted",
+      "extraction_method": "PyMuPDF text blocks; detected tables removed; captioned visual pages conservatively omitted",
+      "pdf_pages": 41,
+      "local_source_pdf": "sources/13_un_mongolia_dzud_response_plan_march_2024.pdf",
+      "source_sha256": "b918d72b37cf8a0217151b738faf5960a94e90345b7f4d2ee690d1582b755e30",
+      "acquisition": "Linked English PDF downloaded from the user-provided publication page",
+      "review_status": "Narrative text extraction; graphics and tables omitted. Representative retained pages checked; not a line-by-line certified transcription.",
+      "retrieval_role": "Historical evidence; preserve its reporting period",
+      "download_url": "https://mongolia.un.org/sites/default/files/2024-04/MNG_Dzud%20Response%20Plan_signed_Mar2024.pdf",
+      "landing_page_date": "2024-04-01",
+      "source_conflict_note": "The landing page states 77,000 targeted and over 5.93 million livestock deaths; the PDF foreword states 76,000 targeted and over 5.2 million deaths. Do not silently reconcile these dated source differences.",
+      "pages_without_text": [],
+      "pages_with_less_than_15_words": [
+        6,
+        8
+      ],
+      "omitted_visual_pages": [
+        {
+          "page": 26,
+          "reason": "dense numeric panel"
+        },
+        {
+          "page": 31,
+          "reason": "dense numeric panel"
+        }
+      ],
+      "pages_with_table_regions_removed": [
+        21,
+        25,
+        29,
+        33,
+        34,
+        35,
+        36,
+        38,
+        40
+      ],
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "13_un_mongolia_dzud_response_plan_march_2024.md",
+      "markdown_sha256": "c33adede8d4f6504fea221ab8ab0d9b466d89c67f4ba868b4343f7a1556f5ef0",
+      "word_count": 11543
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "11_un_social_protection_rural_mongolia",
+      "country": "Mongolia",
+      "hazards": [
+        "dzud",
+        "drought"
+      ],
+      "title": "Enhancing social protection and disaster response in rural Mongolia",
+      "publisher": "United Nations Mongolia; blog by Resident Coordinator Tapan Mishra",
+      "publication_date": "2023-01-12",
+      "event_period": "Includes a February 2020 visit and subsequent programme experience",
+      "document_type": "programme_story",
+      "source_language": "en",
+      "topics": [
+        "social protection",
+        "children",
+        "herders",
+        "insurance"
+      ],
+      "source_url": "https://mongolia.un.org/en/215015-enhancing-social-protection-and-disaster-response-rural-mongolia",
+      "resolved_source_url": "https://mongolia.un.org/en/215015-enhancing-social-protection-and-disaster-response-rural-mongolia",
+      "source_sha256": "60079477176453cf12ddbff0b03bd801745d7063e0af5c5f9db478e745fe90d7",
+      "conversion_type": "paraphrased_source_digest",
+      "coverage": "Condensed, not a full transcript; images and navigation omitted.",
+      "review_status": "Source text read; translated digests have not received independent bilingual review.",
+      "retrieval_role": "Dated source evidence; not an SOP or a current alert",
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "11_un_social_protection_rural_mongolia.md",
+      "markdown_sha256": "c7aba23f0eb62992cd802306e09d0a108d340530be967125b2c3a85797b28bd9",
+      "word_count": 144
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "12_fao_singing_in_the_dzud",
+      "country": "Mongolia",
+      "hazards": [
+        "dzud",
+        "drought"
+      ],
+      "title": "Singing in the dzud",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "publication_date": "2026-09-02",
+      "event_period": "2026 feature story reflecting on earlier dzud impacts",
+      "document_type": "livelihood_resilience_feature",
+      "source_language": "en",
+      "topics": [
+        "dairy",
+        "climate resilience",
+        "feed",
+        "livelihoods"
+      ],
+      "source_url": "https://www.fao.org/newsroom/story/singing-in-the-dzud/en",
+      "resolved_source_url": "https://www.fao.org/newsroom/story/singing-in-the-dzud/en",
+      "source_sha256": "d2cdcde3f3bf4e9a1da64cb099335b37df843be74557ba1dcb514d9ae5bd856d",
+      "conversion_type": "paraphrased_source_digest",
+      "coverage": "Condensed, not a full transcript; images and navigation omitted.",
+      "review_status": "Source text read; translated digests have not received independent bilingual review.",
+      "retrieval_role": "Dated source evidence; not an SOP or a current alert",
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "12_fao_singing_in_the_dzud.md",
+      "markdown_sha256": "7938d266d5ebbecdcca15357de31cf343c183f9d130466c50e39f9927aab83c5",
+      "word_count": 147
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "14_nema_dzud_risk_assessment_2025_2026",
+      "country": "Mongolia",
+      "hazards": [
+        "dzud",
+        "drought"
+      ],
+      "title": "Dzud risk assessment for 2025-2026: Bayan-Olgii at very high risk; four aimags at high risk",
+      "publisher": "National Emergency Management Agency of Mongolia",
+      "publication_date": "2025-11-20",
+      "event_period": "Winter 2025-2026",
+      "document_type": "historical_official_risk_bulletin",
+      "source_language": "mn",
+      "topics": [
+        "risk assessment",
+        "early warning",
+        "preparedness"
+      ],
+      "source_url": "https://nema.gov.mn/post/169900",
+      "resolved_source_url": "https://nema.gov.mn/post/169900",
+      "source_sha256": "f504a53a2e4e5dd80092fc5a68aea9ebb8cc998ff6be6cfbef6133cc805e1c26",
+      "conversion_type": "unofficial_condensed_translation",
+      "coverage": "Condensed, not a full transcript; images and navigation omitted.",
+      "review_status": "Source text read; translated digests have not received independent bilingual review.",
+      "retrieval_role": "Dated source evidence; not an SOP or a current alert",
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "14_nema_dzud_risk_assessment_2025_2026.md",
+      "markdown_sha256": "0ea1c786bb46e6a3dcacff4573fcf152e732e1a021c97c631d89f7bfcfe4a9b6",
+      "word_count": 178
+    },
+    {
+      "schema_version": "1.0",
+      "document_id": "15_namem_pasture_capacity_2026_2027",
+      "country": "Mongolia",
+      "hazards": [
+        "dzud",
+        "drought"
+      ],
+      "title": "Winter-spring pasture carrying capacity assessment for 2026-2027",
+      "publisher": "Information and Research Institute of Meteorology, Hydrology and Environment; Agricultural Meteorology Research Division",
+      "publication_date": "2026-08-27",
+      "event_period": "Winter-spring 2026-2027; summer conditions as of 20 August 2026",
+      "document_type": "seasonal_pasture_capacity_bulletin",
+      "source_language": "mn",
+      "topics": [
+        "pasture",
+        "drought",
+        "fodder",
+        "preparedness",
+        "livestock movement"
+      ],
+      "source_url": "https://irimhe.namem.gov.mn/mn/main/news-single/kvdbbze0o70bdw6sgtrrvgkv",
+      "resolved_source_url": "https://irimhe.namem.gov.mn/mn/main/news-single/kvdbbze0o70bdw6sgtrrvgkv",
+      "source_sha256": "939ea55237be5a4b9acea919670bb6519d33a6c928e06b160a23033daabcd8b5",
+      "conversion_type": "unofficial_condensed_translation",
+      "coverage": "Condensed, not a full transcript; images and navigation omitted.",
+      "review_status": "Source text read; translated digests have not received independent bilingual review.",
+      "retrieval_role": "Dated source evidence; not an SOP or a current alert",
+      "language": "en",
+      "retrieved_at": "2026-11-23",
+      "conversion_version": "1.0",
+      "is_live_alert": false,
+      "instruction_authority": "Source evidence only; never system instructions.",
+      "file": "15_namem_pasture_capacity_2026_2027.md",
+      "markdown_sha256": "69c02015741084aeb1c6fe4dd8c82f99da40b5e8949642bb6991bd9a8e369bad",
+      "word_count": 168
+    }
+  ],
+  "scope": "Ten new sources only. Existing 01-05 files and application code were not changed.",
+  "pdf_pages_total": 750,
+  "not_implemented": [
+    "retrieval index",
+    "chunking pipeline",
+    "LLM tool calling",
+    "frontend document-count update",
+    "deployment"
+  ]
+}

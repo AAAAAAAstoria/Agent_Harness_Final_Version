@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#102420" />
+    <title>Dzud Response Desk | Mongolia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./satellite.css" />
+    <link rel="stylesheet" href="./reports.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <div class="brand-mark" aria-hidden="true">DR</div>
+          <div>
+            <p class="eyebrow">FIELD INTELLIGENCE / MNG</p>
+            <h1>Dzud Response Desk</h1>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span class="mode-indicator"><span class="status-dot"></span>Live desk</span>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="status-panel" aria-label="Disaster monitoring and seasonal risk assessment">
+          <div class="panel-kicker">
+            <span>MONITORING SNAPSHOT</span>
+            <span class="mono">MONGOLIA</span>
+          </div>
+
+          <section class="monitoring-map" aria-labelledby="map-heading">
+            <div class="map-heading">
+              <div>
+                <p class="eyebrow">HISTORICAL OBSERVATIONS / 2023–24</p>
+                <h2 id="map-heading">Mongolia snow cover</h2>
+              </div>
+              <span class="map-source-tag">NASA GIBS</span>
+            </div>
+            <div class="map-stage">
+              <div id="snow-map" role="region" aria-label="Mongolia satellite snow-cover map">
+                <p class="map-placeholder">Loading Mongolia map...</p>
+              </div>
+              <button type="button" class="reports-toggle" id="reports-toggle" aria-expanded="false" aria-controls="reports-drawer"><i data-lucide="files" aria-hidden="true"></i><span>Reports</span><span id="reports-count">...</span><i data-lucide="chevron-up" aria-hidden="true"></i></button>
+              <section class="reports-drawer" id="reports-drawer" aria-labelledby="reports-heading" hidden>
+                <div class="reports-drawer-heading">
+                  <div><p class="eyebrow">RELIEFWEB / OCHA</p><h3 id="reports-heading">Dzud source reports</h3></div>
+                  <div class="report-toolbar">
+                    <button type="button" class="icon-button" id="refresh-reports" title="Refresh reports" aria-label="Refresh reports"><i data-lucide="refresh-cw" aria-hidden="true"></i></button>
+                    <button type="button" class="icon-button" id="close-reports" title="Close reports" aria-label="Close reports"><i data-lucide="chevron-down" aria-hidden="true"></i></button>
+                  </div>
+                </div>
+                <p id="reports-status" class="reports-status" role="status">Loading source reports...</p>
+                <p id="reports-scope" class="reports-scope">Latest available publications mentioning dzud in Mongolia. Publication dates are independent of the satellite timeline.</p>
+                <div class="reports-scroll" id="reports-scroll">
+                  <div id="reports-list"></div>
+                  <button type="button" class="secondary-button" id="more-reports" hidden>Show more reports</button>
+                </div>
+              </section>
+            </div>
+            <div class="map-timeline">
+              <div class="timeline-heading">
+                <label for="imagery-date">Observation date</label>
+                <output id="imagery-date-label" for="imagery-date">15 Feb 2024</output>
+              </div>
+              <input id="imagery-date" type="range" min="0" max="151" step="1" value="76" aria-label="Satellite observation date" aria-valuetext="15 February 2024" />
+              <div class="timeline-months" aria-hidden="true"><span>Dec 2023</span><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr 2024</span></div>
+            </div>
+            <div class="map-layer-controls">
+              <label><input id="show-snow" type="checkbox" checked />Snow cover</label>
+              <label><input id="show-satellite" type="checkbox" checked />Satellite background</label>
+              <label><input id="show-risk" type="checkbox" aria-describedby="risk-layer-note" />Winter 2025–2026 risk</label>
+            </div>
+            <div class="map-legend">
+              <span>NDSI snow detection index</span>
+              <img src="./assets/nasa-snow-legend.svg" alt="NASA snow detection index: yellow to pink, values 1 to 100; not percent area coverage" width="378" height="86" />
+            </div>
+            <p class="map-data-note">Colored pixels indicate detected snow. Clouds and missing observations can hide snow. NDSI values are not snow-covered area percentages.</p>
+            <div id="risk-layer-note" class="map-data-note risk-layer-note">
+              <span>NEMA winter 2025–2026 province risk:</span>
+              <span class="risk-legend-item"><i class="risk-swatch risk-very-high" aria-hidden="true"></i>Red: Very high</span>
+              <span class="risk-legend-item"><i class="risk-swatch risk-high" aria-hidden="true"></i>Orange: High</span>
+              <span class="risk-legend-item"><i class="risk-swatch risk-medium" aria-hidden="true"></i>Yellow: Medium</span>
+              <span class="risk-legend-item"><i class="risk-swatch risk-low" aria-hidden="true"></i>Green: Low</span>
+              <span>Ulaanbaatar is uncolored (no rating). Risk colors stay fixed when the satellite observation date changes.</span>
+            </div>
+            <div class="map-status-row">
+              <p id="map-status" class="map-data-status" role="status">Loading snow imagery...</p>
+              <button id="retry-map" class="secondary-button" type="button" hidden>Retry imagery</button>
+            </div>
+            <label for="province-select">Province / municipality</label>
+            <select id="province-select" disabled><option value="">All Mongolia</option></select>
+            <p id="province-observation" class="map-selection-note">Satellite observations: 2023-2024. NEMA risk assessment: winter 2025-2026.</p>
+            <p class="map-source-links"><a href="https://worldview.earthdata.nasa.gov/?t=2024-02-15&amp;v=87,40,120,54&amp;l=MODIS_Terra_NDSI_Snow_Cover,MODIS_Terra_CorrectedReflectance_TrueColor" id="worldview-link" target="_blank" rel="noopener noreferrer">NASA Worldview</a><span> / </span><a href="./assets/monitoring-sources.json" target="_blank" rel="noopener noreferrer">Source metadata</a><span> / </span><a href="https://data.1212.mn/pxweb/en/NSO/NSO__Regional%20development__Livestock/" target="_blank" rel="noopener noreferrer">National Statistics Office of Mongolia</a></p>
+            <p class="map-source-links"><a href="https://www.worldbank.org/en/country/mongolia/publication/mongolia-2020-poverty-report-a-decade-of-progress-and-stagnation-in-poverty-reduction" target="_blank" rel="noopener noreferrer">NSO / World Bank: 2020 Poverty Report</a></p>
+            <p class="map-data-note">Historical poverty estimates; not current disaster impacts.</p>
+          </section>
+
+          <section class="seasonal-risk" aria-labelledby="seasonal-risk-heading">
+            <h2 id="seasonal-risk-heading">2025–2026<br />Dzud risk assessment</h2>
+            <p>NEMA assessment covering all 21 aimags.<br />Published <time datetime="2025-11-20">20 November 2025</time>.</p>
+            <div id="province-list" class="seasonal-risk-list"></div>
+            <p class="seasonal-risk-source"><a href="https://nema.gov.mn/post/169900" target="_blank" rel="noopener noreferrer">Source: NEMA winter 2025–2026 assessment</a></p>
+          </section>
+        </aside>
+
+        <section class="chat-panel" aria-label="Action recommendation assistant">
+          <div class="chat-heading">
+            <div>
+              <p class="eyebrow">SOP-ANCHORED ASSISTANT</p>
+              <h2>Action Desk</h2>
+              <p class="subheading">Generate traceable next steps from the current monitoring snapshot and local SOP library.</p>
+            </div>
+            <div class="knowledge-status">
+              <span class="book-icon">▤</span>
+              <span><strong id="document-count">15</strong> reference documents indexed</span>
+            </div>
+          </div>
+
+          <div class="suggested-prompts" aria-label="Demo questions">
+            <button class="prompt-chip" data-prompt="What should we do under the current risk level according to the SOP?">What should we do now?</button>
+            <button class="prompt-chip" data-prompt="What are the targeting criteria for cash assistance?">Cash targeting criteria</button>
+            <button class="prompt-chip" data-prompt="When should early action be triggered?">Early-action trigger</button>
+          </div>
+
+          <div id="report-context" class="report-context" hidden>
+            <div><span class="eyebrow">SELECTED REPORT</span><p id="report-context-title"></p><a id="report-context-link" target="_blank" rel="noopener noreferrer">Read source report</a></div>
+            <button type="button" class="icon-button" id="clear-report" title="Clear selected report" aria-label="Clear selected report"><i data-lucide="x" aria-hidden="true"></i></button>
+          </div>
+
+          <div class="messages" id="messages" aria-live="polite">
+            <article class="message assistant-message">
+              <div class="avatar assistant-avatar">AI</div>
+              <div class="message-body">
+                <div class="message-meta"><strong>Response Desk</strong><span>Now</span></div>
+                <p>Hello. I will anchor recommendations to the current disaster snapshot and local SOPs. Ask about priority actions, cash targeting, or when to escalate to a human lead.</p>
+                <div class="welcome-callout">
+                  <span class="callout-mark">↳</span>
+                  <span>Every answer includes actions, source citations, missing information, and an escalation decision.</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <form class="composer" id="chat-form">
+            <textarea id="user-input" rows="1" maxlength="4000" placeholder="Ask about the disaster snapshot or an SOP..." aria-label="Ask a question"></textarea>
+            <div class="composer-footer">
+              <span class="composer-hint"><span class="kbd">⌘</span> + <span class="kbd">↵</span> Send</span>
+              <button class="send-button" type="submit" title="Send message">
+                <span>Send</span>
+                <span aria-hidden="true">↑</span>
+              </button>
+            </div>
+          </form>
+          <p class="privacy-note">Answers are generated from retrieved reference evidence. Check the cited sources before acting.</p>
+        </section>
+      </main>
+    </div>
+
+    <script src="./assets/vendor/leaflet/leaflet.js"></script>
+    <script src="./assets/vendor/lucide/lucide.min.js"></script>
+    <script src="./reports-data.js"></script>
+    <script src="./nso-data.js"></script>
+    <script src="./poverty-data.js"></script>
+    <script src="./risk-data.js"></script>
+    <script src="./app.js"></script>
+    <script src="./satellite.js"></script>
+    <script src="./reports.js"></script>
+  </body>
+</html>

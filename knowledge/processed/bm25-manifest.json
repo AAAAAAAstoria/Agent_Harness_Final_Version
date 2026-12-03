@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "builder_version": "1.0.0",
+  "engine": "lunr",
+  "engine_version": "2.3.9",
+  "ranking": "BM25 with field boosts; Lunr vector scoring",
+  "parameters": {
+    "k1": 1.2,
+    "b": 0.75,
+    "fields": {
+      "text": 1,
+      "section": 1.5,
+      "title": 0.5,
+      "topics": 0.5
+    }
+  },
+  "normalization": "English lowercase, diacritic normalization, alphanumeric tokenization, Lunr stopwords and Porter stemming",
+  "lexicon_version": "1.0.0",
+  "lexicon_sha256": "1c03f614d5c4d1c7942228b4353b18e04f197d06b37d6cbcb3326aafbdd568cd",
+  "chunks_sha256": "170c9e0e09a8d149e710aaf27641c54b5af73f5273847722527cb99d88be030c",
+  "index_sha256": "a9930471e9675126307ed7dce8873f66b9cc7c88a5ededab46e2600bbd33a805",
+  "chunk_count": 582,
+  "document_count": 15,
+  "scope": "Offline lexical retrieval only. Scores are not probabilities or evidence sufficiency judgments."
+}
