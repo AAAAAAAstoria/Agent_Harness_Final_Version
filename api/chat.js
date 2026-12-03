@@ -11,15 +11,23 @@ class ChatError extends Error {
 }
 
 function configuration(env) {
-  const base = env.YUN_API_BASE_URL?.trim();
+  const base = (env.YUN_API_BASE_URL || "https://api.zyai.online/v1").trim();
   const key = env.YUN_API_KEY?.trim();
-  const model = env.YUN_MODEL?.trim();
-  if (!base || !key || !model) throw new ChatError(503, "Chat is not configured. Set YUN_API_KEY, YUN_API_BASE_URL and YUN_MODEL on the server.");
+  const model = (env.YUN_MODEL || "gpt-4.1-mini").trim();
+
+  if (!key) {
+    throw new ChatError(503, "Chat is not configured. Set YUN_API_KEY on the server.");
+  }
+
   let url;
-  try { url = new URL(base); } catch { throw new ChatError(503, "The server API base URL is invalid."); }
+  try { url = new URL(base); } catch {
+    throw new ChatError(503, "The server API base URL is invalid.");
+  }
+
   if (url.protocol !== "https:" || url.username || url.password || url.search || url.hash) {
     throw new ChatError(503, "The server API base URL must be an HTTPS URL without credentials or query parameters.");
   }
+
   return { key, model, url: `${base.replace(/\/+$/, "")}/chat/completions` };
 }
 
